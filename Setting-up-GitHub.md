@@ -1,13 +1,12 @@
 # Installing Git
 
-[https://git-scm.com/downloads](https://git-scm.com/downloads){:target="_blank"}
+<a href="https://git-scm.com/downloads" target="_blank">[Open in New Tab](https://git-scm.com/downloads)</a>
 
-[Git - Download for Windows](https://git-scm.com/downloads/win){:target="_blank"}
+<a href="https://git-scm.com/downloads/win" target="_blank">Git - Download for Windows</a>
 
-[Git - Download for Mac](https://git-scm.com/downloads/mac){:target="_blank"}
+<a href="https://git-scm.com/downloads/mac" target="_blank">Git - Download for Mac</a>
 
-[Git - Download for Linux](https://git-scm.com/downloads/linux){:target="_blank"}
-
+<a href="https://git-scm.com/downloads/linux" target="_blank">Git - Download for Linux</a>
 # Creating an account
 
 **Create account at github.com**
