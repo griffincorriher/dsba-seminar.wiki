@@ -15,3 +15,7 @@ Isolates work from main and others, then merge back in with a pull request
 # Cloning a Repo
 
 # Pull Requests
+
+
+---
+Next: [Best Practices](https://github.com/griffincorriher/dsba-seminar/wiki/Best-Practices)
