@@ -2,7 +2,7 @@
 
 [https://git-scm.com/downloads](https://git-scm.com/downloads)
 
-[Git - Download for Windows](https://git-scm.com/downloads/linux)
+[Git - Download for Windows](https://git-scm.com/downloads/windows)
 
 [Git - Download for Mac](https://git-scm.com/downloads/mac)
 
