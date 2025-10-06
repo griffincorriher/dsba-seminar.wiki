@@ -8,3 +8,6 @@ Go to **Repositories** tab and click **New**
 Fill in information and click **Create repository**
 
 <img height="600" alt="image" src="https://github.com/user-attachments/assets/b38ae056-1144-40b7-9497-8362a233e9e6" />
+
+---
+Next: [Branches & Pull Requests](https://github.com/griffincorriher/dsba-seminar/wiki/Branches-&-Pull-Requests)
