@@ -18,4 +18,5 @@
   - Utilize the issues tab for ideas and goals
   - Tag issues for teammates to focus on
 
-
+---
+Next: [Setting up GitHub](https://github.com/griffincorriher/dsba-seminar/wiki/Setting-up-GitHub)
