@@ -46,3 +46,6 @@ cat ~/.ssh/id_rsa.pub
 **Add key to GitHub:**
 
 	Settings > SSH and GPG keys.
+
+---
+Next: [Creating Repositories](https://github.com/griffincorriher/dsba-seminar/wiki/Creating-Repositories)
