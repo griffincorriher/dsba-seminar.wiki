@@ -30,7 +30,7 @@ ex:
      git config --global user.email "griffincorriher@example.com"
      ```
 
-**Create know hosts file:**
+**Create known_hosts file:**
 
 ```bash
 ssh-keyscan github.com >> ~/.ssh/known_hosts
