@@ -31,6 +31,12 @@ ex:
      git config --global user.email "griffincorriher@example.com"
      ```
 
+**Create know hosts file:**
+
+```bash
+ssh-keyscan github.com >> ~/.ssh/known_hosts
+```
+
 **Generate SSH key:**
 
 ```bash
@@ -41,12 +47,6 @@ ssh-keygen -t ed25519 –C "youremail@example.com"
 
 ```bash
 cat ~/.ssh/id_ed25519.pub
-```
-
-**Create know hosts file:**
-
-```bash
-ssh-keyscan github.com >> ~/.ssh/known_hosts
 ```
 
 **Add key to GitHub:**
