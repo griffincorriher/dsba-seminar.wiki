@@ -14,21 +14,21 @@
 
 1. In your terminal run commands:
 ```bash
-git config --global user.name "YourName“
+git config --global user.name "YourName"
 ```
 
 ex: 
      ```bash
-    git config --global user.name “Griffin Corriher“
+    git config --global user.name "GriffinCorriher"
      ```
 
 ```bash
-git config --global user.email youremail@example.com
+git config --global user.email "youremail@example.com"
 ```
 
 ex: 
      ```bash
-     git config --global user.email “griffincorriher@example.com"
+     git config --global user.email "griffincorriher@example.com"
      ```
 
 **Generate SSH key:**
