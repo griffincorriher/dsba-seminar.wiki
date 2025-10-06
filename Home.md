@@ -3,7 +3,7 @@
 2. [Setting up GitHub][settingupgithub]
 3. [Creating Repositories][creatingrepo]
 4. [Branches & Pull Requests][branches]
-5. [Branches & Pull Requests][bestpractices]
+5. [Best Practices][bestpractices]
 
 
 [introduction]: https://github.com/griffincorriher/dsba-seminar/wiki/GitHub-Introduction
