@@ -34,13 +34,19 @@ ex:
 **Generate SSH key:**
 
 ```bash
-ssh-keygen -t rsa -b 4096 –C "youremail@example.com"
+ssh-keygen -t ed25519 –C "youremail@example.com"
 ```
 
 **Copy key:**
 
 ```bash
-cat ~/.ssh/id_rsa.pub
+cat ~/.ssh/id_ed25519.pub
+```
+
+**Create know hosts file:**
+
+```bash
+ssh-keyscan github.com >> ~/.ssh/known_hosts
 ```
 
 **Add key to GitHub:**
